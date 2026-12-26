@@ -78,7 +78,7 @@ CyberRisk_Control_Insurance/
 ## 4. Yêu cầu cài đặt
 
 -   Python 3.
--   Visual Studio Code hoặc trình soạn thảo Python tương đương.
+-   Visual Studio Code.
 -   Các thư viện Python cơ bản cần cài: `pandas`, `numpy`, `matplotlib`.
 
 ## 5. Hướng dẫn cài đặt và chạy
