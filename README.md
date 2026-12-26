@@ -124,9 +124,6 @@ python mo_phong_control_insurance_v2.py
 Kết quả được lưu trong thư mục `KetQuaMoPhong` theo cấu hình của chương
 trình.
 
-> **Lưu ý:** Đây là hướng dẫn cài đặt cơ bản dựa trên cấu trúc thư mục.
-> Nếu mã nguồn thực tế sử dụng thêm thư viện hoặc đường dẫn dữ liệu
-> khác, cần bổ sung thư viện và điều chỉnh đường dẫn tương ứng.
 
 ## 6. Các nhóm phương án mô phỏng
 
