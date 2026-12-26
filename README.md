@@ -151,13 +151,6 @@ Monte Carlo và dữ liệu chi tiết của 10.000 lần mô phỏng. Các kế
 ## 8. Nguồn dữ liệu
 
 -   **VERIS Community Database (VCDB):** https://github.com/vz-risk/VCDB
--   **VERIS Framework:** https://verisframework.org/
 
-## 9. Ghi chú
 
--   Tỷ lệ giảm tổn thất, chi phí kiểm soát và điều khoản bảo hiểm là
-    tham số đầu vào của mô hình; cần phân biệt với dữ liệu sự cố thực tế
-    từ VCDB.
--   Không đổi tên hoặc di chuyển các tệp CSV đầu vào nếu chương trình
-    đang tham chiếu trực tiếp đến đường dẫn hiện tại.
--   Nên giữ bản sao dữ liệu VCDB gốc để kiểm tra và đối chiếu.
+
