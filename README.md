@@ -95,7 +95,7 @@ Hoặc tải mã nguồn về máy và giải nén.
 
 Mở thư mục `CyberRisk_Control_Insurance` bằng Visual Studio Code.
 
-### Bước 3: Tạo môi trường ảo (khuyến nghị)
+### Bước 3: Tạo môi trường ảo 
 
 ``` bash
 python -m venv .venv
