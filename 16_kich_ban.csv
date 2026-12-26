@@ -1,0 +1,17 @@
+﻿Ma_phuong_an,Ten_phuong_an,Nhom_phuong_an,Ma_kiem_soat,Ma_bao_hiem,Chi_phi_kiem_soat_nam_USD,Ty_le_giam_ton_that,Ty_le_bao_hiem,Muc_khau_tru_USD,Han_muc_chi_tra_USD,Ty_le_phu_phi
+PA01,Khong kiem soat - Khong bao hiem,Phuong an co so,CTRL-0,INS-0,0,0.0,0.0,0,0,0.0
+PA02,Khong kiem soat - Bao hiem bao phu mot phan,Chi bao hiem,CTRL-0,INS-1,0,0.0,0.8,10000,1000000,0.2
+PA03,Khong kiem soat - Bao hiem bao phu cao,Chi bao hiem,CTRL-0,INS-2,0,0.0,1.0,10000,5000000,0.2
+PA04,Khong kiem soat - Bao hiem bao phu thap,Chi bao hiem,CTRL-0,INS-3,0,0.0,0.5,25000,1000000,0.2
+PA05,Kiểm soát cơ bản - Khong bao hiem,Chi kiem soat,CTRL-1,INS-0,5000,0.15,0.0,0,0,0.0
+PA06,Kiểm soát cơ bản - Bao hiem bao phu mot phan,Ket hop kiem soat va bao hiem,CTRL-1,INS-1,5000,0.15,0.8,10000,1000000,0.2
+PA07,Kiểm soát cơ bản - Bao hiem bao phu cao,Ket hop kiem soat va bao hiem,CTRL-1,INS-2,5000,0.15,1.0,10000,5000000,0.2
+PA08,Kiểm soát cơ bản - Bao hiem bao phu thap,Ket hop kiem soat va bao hiem,CTRL-1,INS-3,5000,0.15,0.5,25000,1000000,0.2
+PA09,Kiểm soát trung bình - Khong bao hiem,Chi kiem soat,CTRL-2,INS-0,15000,0.3,0.0,0,0,0.0
+PA10,Kiểm soát trung bình - Bao hiem bao phu mot phan,Ket hop kiem soat va bao hiem,CTRL-2,INS-1,15000,0.3,0.8,10000,1000000,0.2
+PA11,Kiểm soát trung bình - Bao hiem bao phu cao,Ket hop kiem soat va bao hiem,CTRL-2,INS-2,15000,0.3,1.0,10000,5000000,0.2
+PA12,Kiểm soát trung bình - Bao hiem bao phu thap,Ket hop kiem soat va bao hiem,CTRL-2,INS-3,15000,0.3,0.5,25000,1000000,0.2
+PA13,Kiểm soát nâng cao - Khong bao hiem,Chi kiem soat,CTRL-3,INS-0,30000,0.45,0.0,0,0,0.0
+PA14,Kiểm soát nâng cao - Bao hiem bao phu mot phan,Ket hop kiem soat va bao hiem,CTRL-3,INS-1,30000,0.45,0.8,10000,1000000,0.2
+PA15,Kiểm soát nâng cao - Bao hiem bao phu cao,Ket hop kiem soat va bao hiem,CTRL-3,INS-2,30000,0.45,1.0,10000,5000000,0.2
+PA16,Kiểm soát nâng cao - Bao hiem bao phu thap,Ket hop kiem soat va bao hiem,CTRL-3,INS-3,30000,0.45,0.5,25000,1000000,0.2

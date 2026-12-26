@@ -1,0 +1,5 @@
+﻿Ma_kiem_soat,Ten_muc_kiem_soat,chi_phi_nam_USD,Ty_le_giam,Ghi_chu
+CTRL-0,Không áp dụng kiểm soát,0,0.0,Không triển khai biện pháp kiểm soát.
+CTRL-1,Kiểm soát cơ bản,5000,0.15,Giả định giảm tổn thất 15%.
+CTRL-2,Kiểm soát trung bình,15000,0.3,Giả định giảm tổn thất 30%.
+CTRL-3,Kiểm soát nâng cao,30000,0.45,Giả định giảm tổn thất 45%.

@@ -1,0 +1,195 @@
+﻿Duong_Dan_Truong,So_File_Xuat_Hien,Ty_Le_Bao_Phu,Kieu_Du_Lieu,Gia_Tri_Mau
+action.environmental.notes,1,0.01%,str,explosion and fire at Shaw Communications building
+action.environmental.variety,10,0.09%,list[str],['Hurricane']
+action.error.notes,400,3.78%,str, [through ]
+action.error.variety,2774,26.18%,list[str],['Misconfiguration']
+action.error.vector,2774,26.18%,list[str],['Carelessness']
+action.hacking.cve,967,9.13%,str,CVE-2023-34362; CVE-2023-35036; CVE-2023-35708
+action.hacking.notes,1139,10.75%,str,"it was as easy as using a commonly used password, that is often the default code"
+action.hacking.result,1474,13.91%,list[str],['Infiltrate']
+action.hacking.variety,3635,34.31%,list[str],"['Other', 'Exploit vuln']"
+action.hacking.vector,3635,34.31%,list[str],['Web application']
+action.malware.cve,184,1.74%,str,CVE-2010-0249
+action.malware.name,297,2.8%,str,Aurora;Hydraq
+action.malware.notes,864,8.15%,str," VERIS 1_3_7 to 1_4_0 Migration script, to fix extortion and ransomware attacks"
+action.malware.result,1038,9.8%,list[str],['Exfiltrate']
+action.malware.variety,1774,16.74%,list[str],"['Backdoor', 'Backdoor or C2', 'Ransomware']"
+action.malware.vector,1774,16.74%,list[str],"['Direct install', 'Remote injection']"
+action.misuse.notes,135,1.27%,str,likely through webapp
+action.misuse.result,218,2.06%,list[str],['Unknown']
+action.misuse.variety,1829,17.26%,list[str],['Privilege abuse']
+action.misuse.vector,1829,17.26%,list[str],['LAN access']
+action.physical.notes,50,0.47%,str, VERIS 1_3_7 to 1_4_0 Migration script to remove privileged access
+action.physical.result,233,2.2%,list[str],"['Infiltrate', 'Exfiltrate']"
+action.physical.variety,1720,16.23%,list[str],['Theft']
+action.physical.vector,1720,16.23%,list[str],['Personal vehicle']
+action.social.notes,73,0.69%,str,attempted to extort money from the company in a name and shame attack
+action.social.result,131,1.24%,list[str],['Exfiltrate']
+action.social.target,681,6.43%,list[str],['Manager']
+action.social.variety,681,6.43%,list[str],['Pretexting']
+action.social.vector,681,6.43%,list[str],['Phone']
+action.unknown.notes,147,1.39%,str,unknown infiltration
+action.unknown.result,148,1.4%,list[str],['Infiltrate']
+actor.external.country,6019,56.8%,list[str],['Unknown']
+actor.external.motive,6022,56.83%,list[str],['Financial']
+actor.external.name,1028,9.7%,list[str],['Cl0p ransomware group']
+actor.external.notes,676,6.38%,str,Nigerian IP address
+actor.external.region,6019,56.8%,list[str],['000000']
+actor.external.variety,6022,56.83%,list[str],['Unknown']
+actor.internal.job_change,331,3.12%,list[str],['Hired']
+actor.internal.motive,4253,40.14%,list[str],['Unknown']
+actor.internal.notes,161,1.52%,str,Actors obtained employment with fake identities and skimmed credit cards. Sought
+actor.internal.variety,4253,40.14%,list[str],['Unknown']
+actor.partner.country,384,3.62%,list[str],['Unknown']
+actor.partner.industry,384,3.62%,str,000
+actor.partner.motive,384,3.62%,list[str],['Unknown']
+actor.partner.name,10,0.09%,list[str],['Potomac Healthcare']
+actor.partner.notes,160,1.51%,str,Medi-Waste Disposal
+actor.partner.region,384,3.62%,list[str],['000000']
+actor.unknown.notes,34,0.32%,str,"It does not provide enough info, but I am going to assume it was stolen by an ex"
+asset.assets[].amount,1097,10.35%,int,1
+asset.assets[].variety,10596,100.0%,str,S - Database
+asset.cloud,10595,99.99%,list[str],['Unknown']
+asset.country,515,4.86%,list[str],['US']
+asset.hosting,197,1.86%,list[str],['External - unknown environment']
+asset.management,326,3.08%,list[str],['External']
+asset.notes,889,8.39%,str,Following enumerations present before veris 1.3.3 removed: asset.governance.Pers
+asset.ownership,148,1.4%,list[str],['Customer']
+asset.role,1972,18.61%,list[str],['IT']
+asset.total_amount,880,8.31%,int,1
+attribute.availability.duration.unit,342,3.23%,str,Never
+attribute.availability.duration.value,128,1.21%,"float, int",1
+attribute.availability.notes,134,1.26%,str,rm -fr prior to defacement.
+attribute.availability.variety,2801,26.43%,list[str],['Loss']
+attribute.confidentiality.data[].amount,3974,37.5%,int,4243434
+attribute.confidentiality.data[].variety,9908,93.51%,str,Unknown
+attribute.confidentiality.data_disclosure,9908,93.51%,str,Yes
+attribute.confidentiality.data_total,5398,50.94%,int,1
+attribute.confidentiality.data_victim,7390,69.74%,list[str],['Customer']
+attribute.confidentiality.data_volume,8,0.08%,int,378
+attribute.confidentiality.notes,813,7.67%,str,article says 7 GB's of sensitive data. no other details. 
+attribute.confidentiality.state,7561,71.36%,list[str],['Stored']
+attribute.integrity.notes,258,2.43%,str,Hackers sent email to patients asking for banking information after compromising
+attribute.integrity.variety,3335,31.47%,list[str],['Fraudulent transaction']
+attribute.unknown.notes,25,0.24%,str,Added by rules.py due to no attribute section.
+attribute.unknown.result,2,0.02%,list[str],['unknown']
+campaign_id,192,1.81%,str,D9A0A1DC-6201-48A2-B270-E7C6EF530D13
+confidence,3353,31.64%,str,High
+control_failure,13,0.12%,str,failure to follow proper disposal procedure.
+cost_corrective_action,16,0.15%,str,Simple and cheap
+discovery_method.external.variety,4374,41.28%,list[str],['Security researcher']
+discovery_method.internal.variety,1584,14.95%,list[str],['Reported by employee']
+discovery_method.other,131,1.24%,bool,True
+discovery_method.partner.variety,45,0.42%,list[str],['Unknown']
+discovery_method.unknown,4483,42.31%,bool,True
+discovery_notes,505,4.77%,str,The user who found the flaw showed off the unlimited access to the Journal de Mo
+impact.iso_currency_code,234,2.21%,str,USD
+impact.loss[].amount,288,2.72%,"float, int",100000
+impact.loss[].max_amount,4,0.04%,int,2100000
+impact.loss[].min_amount,7,0.07%,int,300
+impact.loss[].rating,246,2.32%,str,Moderate
+impact.loss[].variety,499,4.71%,str,Brand damage
+impact.notes,151,1.43%,str,Company Executive arrested
+impact.overall_amount,337,3.18%,"float, int",100000
+impact.overall_max_amount,4,0.04%,int,1500
+impact.overall_min_amount,11,0.1%,int,4400000
+impact.overall_rating,6101,57.58%,str,Unknown
+incident_id,10596,100.0%,str,0001AA7F-C601-424A-B2B8-BE6C9F5164E7
+malware.result,1,0.01%,list[str],['Deploy payload']
+malware.variety,1,0.01%,list[str],['Ransomware']
+malware.vector,1,0.01%,list[str],['Direct install']
+notes,485,4.58%,str,Operation Aurora
+plus.analysis_status,10281,97.03%,str,First pass
+plus.analyst,9842,92.88%,str,swidup
+plus.analyst_notes,220,2.08%,str,First batch using new tool.
+plus.asset.total,1045,9.86%,str,No
+plus.asset_os,58,0.55%,list[str],['Windows']
+plus.attack_difficulty_initial,175,1.65%,str,Not Applicable
+plus.attack_difficulty_legacy,53,0.5%,str,Not Applicable
+plus.attack_difficulty_subsequent,113,1.07%,str,Not Applicable
+plus.attribute.confidentiality.credit_monitoring,4969,46.9%,str,Unknown
+plus.attribute.confidentiality.credit_monitoring_years,311,2.94%,int,1
+plus.attribute.confidentiality.data_abuse,3460,32.65%,str,Yes
+plus.attribute.confidentiality.partner_data,92,0.87%,str,Yes
+plus.attribute.confidentiality.partner_number,17,0.16%,int,6
+plus.created,10596,100.0%,str,2014-07-30T19:04:08Z
+plus.credit_monitoring,10,0.09%,str,yes
+plus.credit_monitoring_years,9,0.08%,"int, str",1
+plus.data_abuse,5,0.05%,str,Yes
+plus.dbir_year,5668,53.49%,int,2014
+plus.event_chain[].action,2829,26.7%,str,err
+plus.event_chain[].actor,2826,26.67%,str,int
+plus.event_chain[].asset,2819,26.6%,str,srv
+plus.event_chain[].attribute,2827,26.68%,str,cp
+plus.event_chain[].summary,2247,21.21%,str,misconfigured s3 bucket
+plus.github,7166,67.63%,str,16572
+plus.investigator,2,0.02%,str,Ryan
+plus.master_id,10596,100.0%,str,0001AA7F-C601-424A-B2B8-BE6C9F5164E7
+plus.modified,10596,100.0%,str,2015-02-13T16:50:35Z
+plus.pci.requirements.req_1.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_10.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_11.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_12.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_2.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_3.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_4.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_5.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_6.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_7.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_8.in_place,1,0.01%,str,Yes
+plus.pci.requirements.req_9.in_place,1,0.01%,str,Yes
+plus.row_number,126,1.19%,int,4
+plus.security_maturity,2,0.02%,str,Unknown
+plus.sub_source,2216,20.91%,str,priority
+plus.timeline.notification.day,5206,49.13%,int,8
+plus.timeline.notification.month,6032,56.93%,int,11
+plus.timeline.notification.year,6788,64.06%,int,2020
+plus.unknown_unknowns,6,0.06%,list[str],['Unknown']
+plus.value_chain.cash-out.variety,1,0.01%,list[str],['Cryptocurrency']
+plus.value_chain.development.variety,1,0.01%,list[str],['Payload']
+plus.value_chain.distribution.variety,1,0.01%,list[str],['Direct']
+reference,10110,95.41%,str,http://vcdb.org/pdf/va-security.pdf
+schema_name,1391,13.13%,str,vcdb
+schema_version,10596,100.0%,str,1.4.0
+security_incident,10596,100.0%,str,Confirmed
+source_id,10464,98.75%,str,vcdb
+summary,10596,100.0%,str,A billing clerk filed a claim for Patient A without consent to bill for 7332 pro
+targeted,3284,30.99%,str,NA
+timeline.compromise.unit,1470,13.87%,str,Seconds
+timeline.compromise.value,27,0.25%,int,24
+timeline.containment.unit,1153,10.88%,str,Days
+timeline.containment.value,298,2.81%,"float, int",2
+timeline.discovery.unit,2771,26.15%,str,Months
+timeline.discovery.value,1436,13.55%,"float, int",2
+timeline.exfiltration.unit,1193,11.26%,str,Minutes
+timeline.exfiltration.value,29,0.27%,"float, int",3
+timeline.incident.day,4601,43.42%,int,9
+timeline.incident.month,7657,72.26%,int,4
+timeline.incident.time,13,0.12%,str,04:05:00 PM
+timeline.incident.year,10596,100.0%,int,2010
+value_chain.NA,7,0.07%,bool,True
+value_chain.cash-out.notes,385,3.63%,str,VERIS 1.3.6: value_chain.development.variety.Cryptocurrency added because action
+value_chain.cash-out.variety,641,6.05%,list[str],['Cryptocurrency']
+value_chain.development.notes,459,4.33%,str,VERIS 1.3.6: value_chain.development.variety.Email added because action.social.v
+value_chain.development.variety,1446,13.65%,list[str],['Exploit']
+value_chain.distribution.notes,1198,11.31%,str,VERIS 1.3.6: value_chain.distribution.variety.Email added because action.social.
+value_chain.distribution.variety,1347,12.71%,list[str],['Email']
+value_chain.money laundering.variety,42,0.4%,list[str],['Unknown']
+value_chain.non-distribution services.notes,4,0.04%,str,took photos
+value_chain.non-distribution services.variety,55,0.52%,list[str],['Unknown']
+value_chain.targeting.notes,433,4.09%,str,VERIS 1.3.6: value_chain.targeting.variety.Email addresses added because action.
+value_chain.targeting.variety,621,5.86%,list[str],['Email addresses']
+victim.country,10596,100.0%,list[str],['US']
+victim.employee_count,10596,100.0%,str,Over 100000
+victim.government,10596,100.0%,list[str],['Unknown']
+victim.industry,10596,100.0%,str,923140
+victim.locations_affected,1799,16.98%,int,1
+victim.notes,75,0.71%,str,MOAB Training International is a company that provides courses on the management
+victim.region,10594,99.98%,list[str],['019021']
+victim.revenue.amount,505,4.77%,int,5000000
+victim.revenue.iso_currency_code,513,4.84%,str,USD
+victim.secondary.amount,358,3.38%,int,1
+victim.secondary.notes,85,0.8%,str,transmited confidential documents
+victim.secondary.victim_id,332,3.13%,list[str],['Ridgeview Medical Center']
+victim.state,7230,68.23%,str,MO
+victim.victim_id,10260,96.83%,str,United States Department of Veterans Affairs

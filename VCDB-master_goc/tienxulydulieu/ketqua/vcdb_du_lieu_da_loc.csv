@@ -1,0 +1,214 @@
+﻿incident_id,source_file,incident_year,actions,currency_code,overall_amount,overall_amount_source,loss_varieties,loss_amounts,loss_details,loss_count
+4d331ca0-0b73-11e8-827c-bba53cbad290,011c5034-b0a2-47e6-a9fc-8e725cde01db.json,2016,hacking,USD,100000.0,impact.overall_amount,Response and recovery,100000,Response and recovery: 100000 USD,1
+0343D549-E369-4A69-B80E-CEB4A81FDEFD,0343D549-E369-4A69-B80E-CEB4A81FDEFD.json,2011,error,GBP,60000.0,impact.overall_amount,Legal and regulatory,60000,Legal and regulatory: 60000 GBP,1
+1AFC55DA-F781-4E3B-B8FE-DF0CEB402A56,03DADCC5-8BCE-4CCD-BCAD-58609394620D.json,2005,misuse,USD,940000000.0,impact.overall_amount,Legal and regulatory,9.4e+08,Legal and regulatory: 9.4e+08 USD,1
+f1dfe4a0-9047-11e8-8b32-9bc4732308c2,04f7e09d-93a3-4da1-9de9-85bd835ea01c.json,2015,social,USD,834000.0,impact.overall_amount,Asset and fraud,834000,Asset and fraud: 834000 USD,1
+de74d1c0-b077-11f0-8414-4f6a150c9ef6,05016c32-5cc7-484e-a718-6b6dc9e3e678.JSON,2024,hacking; malware,KRW,463000000.0,impact.overall_amount,Legal and regulatory,4.63e+08,Legal and regulatory: 4.63e+08 KRW,1
+23cf5870-ec41-11e7-b683-c1703914e4a4,0625024d-97d6-4dc8-bd6e-ea0081ecd5ad.json,2011,error,EUR,70000.0,impact.overall_amount,Legal and regulatory,70000,Legal and regulatory: 70000 EUR,1
+d42bf5c0-3467-11ed-b144-457a87672420,07c43659-2d2c-4c9e-88f2-b4f20d44aa4c.JSON,2021,hacking,USD,290000000.0,impact.overall_amount,Asset and fraud,2.9e+08,Asset and fraud: 2.9e+08 USD,1
+7CBA77E1-4684-4F2E-9C2F-AFF06E479DD6,0819D4A5-BBFB-4293-AA08-F63375B38475.json,2012,misuse,USD,25000.0,impact.overall_amount,Legal and regulatory,25000,Legal and regulatory: 25000 USD,1
+F1738847-66E8-4A29-AFB8-E19D0B445B30,09286F8E-9859-4E28-A87D-4C12A0821ABF.json,2013,misuse,USD,77777.0,impact.overall_amount,Asset and fraud,77777,Asset and fraud: 77777 USD,1
+3f1497f0-3929-11ed-a11a-bb811330b875,0aa00fec-9821-4283-ad3d-46893e0ed5f0.JSON,2022,hacking,USD,190000000.0,impact.overall_amount,Asset and fraud,1.9e+08,Asset and fraud: 1.9e+08 USD,1
+9242C268-4AB8-4B18-B3B6-316FEED63778,0C13053C-123F-4E65-8349-4F8512AFAB84.json,2016,hacking; malware; social,USD,300.0,impact.overall_amount,Asset and fraud,300,Asset and fraud: 300 USD,1
+0E1CBE78-9EED-4D73-9779-F6B575481267,0E1CBE78-9EED-4D73-9779-F6B575481267.json,2015,physical,GBP,200000.0,impact.overall_amount,Legal and regulatory,200000,Legal and regulatory: 200000 GBP,1
+0CB75F1A-30BD-40E8-865B-628863F5AF67,0F6A9DCF-1CB5-4449-9E28-B870AC6E9A2F.json,2015,hacking,USD,57000000.0,impact.overall_amount,Legal and regulatory,5.7e+07,Legal and regulatory: 5.7e+07 USD,1
+10AEA5FC-BF17-472C-AAD9-5C919B630678,10AEA5FC-BF17-472C-AAD9-5C919B630678.json,2009,misuse,USD,120000.0,impact.overall_amount,Asset and fraud,120000,Asset and fraud: 120000 USD,1
+6876AF13-A15C-4053-ACE0-F50F68EE14AA,10F4E530-AB1B-4A75-BFA8-B361B438503F.json,2011,misuse,USD,419139.0,impact.overall_amount,Asset and fraud,419139,Asset and fraud: 419139 USD,1
+12FA148B-4F30-4432-A143-A0108EE26316,12FA148B-4F30-4432-A143-A0108EE26316.json,2013,misuse; social,USD,11000000.0,impact.overall_amount,Asset and fraud,1.1e+07,Asset and fraud: 1.1e+07 USD,1
+138A8E69-1162-4393-B924-BD5E22164F17,138A8E69-1162-4393-B924-BD5E22164F17.json,2007,physical,GBP,980000.0,impact.overall_amount,Legal and regulatory,980000,Legal and regulatory: 980000 GBP,1
+929834E0-5BA6-4B7E-A742-FCB5DD48260A,168900B9-94E7-4096-BC66-476096963FA0.json,2016,physical,USD,60000.0,impact.overall_amount,Asset and fraud,60000,Asset and fraud: 60000 USD,1
+16AEA53A-23A4-4F20-A3F6-92FF298EAE36,16AEA53A-23A4-4F20-A3F6-92FF298EAE36.json,2006,misuse,USD,9000.0,impact.overall_amount,Asset and fraud,9000,Asset and fraud: 9000 USD,1
+16F4FE46-44F2-467B-B5F6-A153F6357D40,16F4FE46-44F2-467B-B5F6-A153F6357D40.json,2009,misuse,USD,200000.0,impact.overall_amount,Legal and regulatory,200000,Legal and regulatory: 200000 USD,1
+b5cb95a0-df52-11e7-98c9-5b20d709bc39,1a35e09c-682e-4d9b-b3ac-c1c0327b0ba4.json,2014,error,USD,387200.0,impact.overall_amount,Legal and regulatory,387200,Legal and regulatory: 387200 USD,1
+1ABA78B7-6264-4870-9688-3672D7C5667A,1ABA78B7-6264-4870-9688-3672D7C5667A.json,2012,error,GBP,120000.0,impact.overall_amount,Legal and regulatory,120000,Legal and regulatory: 120000 GBP,1
+1AD85AB2-E09D-4170-9B2C-9CF36A6A84DA,1AD85AB2-E09D-4170-9B2C-9CF36A6A84DA.json,2013,physical; social,GBP,1300000.0,impact.overall_amount,Asset and fraud,1.3e+06,Asset and fraud: 1.3e+06 GBP,1
+1B0D15CA-D0FB-4919-82A7-4D3630E1DF4D,1B0D15CA-D0FB-4919-82A7-4D3630E1DF4D.json,2005,hacking,USD,333700000.0,impact.overall_amount,Legal and regulatory; Asset and fraud; Response and recovery,9.7e+06; 6.8e+07; 2.56e+08,Legal and regulatory: 9.7e+06 USD | Asset and fraud: 6.8e+07 USD | Response and recovery: 2.56e+08 USD,3
+1B0D36AE-C0E4-4486-9095-1FB4D13BCCF0,1B0D36AE-C0E4-4486-9095-1FB4D13BCCF0.json,2012,hacking,USD,2725000.0,impact.overall_amount,Legal and regulatory,2.725e+06,Legal and regulatory: 2.725e+06 USD,1
+1C06FF20-8E09-413C-8173-2785FA41E0E0,1C06FF20-8E09-413C-8173-2785FA41E0E0.json,2011,physical,USD,32363.0,impact.overall_amount,Asset and fraud,32363,Asset and fraud: 32363 USD,1
+4bb95280-b472-11eb-a85f-450a4af904b1,1fe0bd58-95f1-4c03-92e6-908be66d5c8b.json,2021,hacking; malware; social,USD,4400000.0,impact.overall_amount,Other,4.4e+06,Other: 4.4e+06 USD,1
+57F0AF77-FECF-404B-99A1-501ACB34382E,20277C21-4645-42A5-8499-45B40E6D23B6.json,2015,misuse; physical,USD,1421.0,impact.overall_amount,Asset and fraud,1421,Asset and fraud: 1421 USD,1
+BBFC0D84-A774-4143-8205-2F0A2D37F9EF,2184C67B-AD44-4EF9-902A-4F07D1118BA9.json,2014,error; misuse,GBP,130000.0,impact.overall_amount,Legal and regulatory,130000,Legal and regulatory: 130000 GBP,1
+21A91BBA-E8F4-4EB1-93E1-463B1D68403D,21A91BBA-E8F4-4EB1-93E1-463B1D68403D.json,2012,hacking,USD,31650.0,impact.overall_amount,Response and recovery,31650,Response and recovery: 31650 USD,1
+21E1B7E1-A38A-4284-9A05-CAE129C2402C,21E1B7E1-A38A-4284-9A05-CAE129C2402C.json,2013,hacking,USD,3700000.0,impact.overall_amount,Response and recovery; Business disruption,1.6e+06; 2.1e+06,Response and recovery: 1.6e+06 USD | Business disruption: 2.1e+06 USD,2
+409abb40-35d2-11ed-9153-3540a8e4c67f,2284629f-9391-4572-b6cf-8574b350d29d.JSON,2022,hacking,USD,326000000.0,impact.overall_amount,Asset and fraud,3.26e+08,Asset and fraud: 3.26e+08 USD,1
+230092F0-C4CC-422B-B3AA-92AD5AFB53C8,230092F0-C4CC-422B-B3AA-92AD5AFB53C8.json,2013,malware; social,USD,300.0,impact.overall_amount,Asset and fraud,300,Asset and fraud: 300 USD,1
+8CDF65B7-940D-4731-8A6F-9F1CDC9FE278,2340CE40-BDBA-4346-949C-03356F2E227C.json,2016,physical,USD,500000.0,impact.overall_amount,Asset and fraud,500000,Asset and fraud: 500000 USD,1
+4DCDEF62-AADE-47B0-90A7-61D5B4759E7F,23D13AFD-FFF5-44E4-B3AF-F45D80918616.json,2016,misuse; social,USD,102322.0,impact.overall_amount,Asset and fraud,102322,Asset and fraud: 102322 USD,1
+707b9fa0-a0a8-11e8-899a-23ad2f84ca7d,242aecf8-1ab8-449f-a473-e2a50907ad2c.json,2017,hacking; misuse; physical,USD,22000.0,impact.overall_amount,Asset and fraud,22000,Asset and fraud: 22000 USD,1
+3A6B1F1C-DFA1-4617-ABDF-2AD766A35E9E,25259B3D-9543-4F88-9EDB-E75DCC92B84D.json,2015,error,USD,70000.0,impact.overall_amount,Legal and regulatory,70000,Legal and regulatory: 70000 USD,1
+83658A53-37B7-4586-A8DB-DEE5B31AA0C2,271BB4B4-8135-49C1-9D35-BA753BF52C03.json,2015,misuse,USD,200000.0,impact.overall_amount,Asset and fraud,200000,Asset and fraud: 200000 USD,1
+dfdcf570-c58d-11e7-8314-790c8d59abbb,27bcaf86-f5b2-47e2-bf7a-6e8fb1250f2a.json,2009,error; misuse,USD,1000000.0,impact.overall_amount,Legal and regulatory,1e+06,Legal and regulatory: 1e+06 USD,1
+2B6947F8-AFFA-41D2-9140-CC67CCC2FC9A,2B6947F8-AFFA-41D2-9140-CC67CCC2FC9A.json,2010,error,USD,4300000.0,impact.overall_amount,Legal and regulatory,4.3e+06,Legal and regulatory: 4.3e+06 USD,1
+135A05BA-A6E8-4DA9-B3BD-7DB2686D2556,2B9B7339-71FC-4689-B8D2-8AD99A79ADAC.json,2012,misuse,USD,5300000.0,impact.overall_amount,Asset and fraud,5.3e+06,Asset and fraud: 5.3e+06 USD,1
+2D73DAE3-B143-41B1-9DCF-8A5F478A6588,2D73DAE3-B143-41B1-9DCF-8A5F478A6588.json,2014,hacking,USD,176662.0,impact.overall_amount,Response and recovery,176662,Response and recovery: 176662 USD,1
+2DD09DCC-5ACA-4F00-B1E7-E120BA3523C9,2DD09DCC-5ACA-4F00-B1E7-E120BA3523C9.json,2013,physical,USD,400000.0,impact.overall_amount,Asset and fraud,400000,Asset and fraud: 400000 USD,1
+994e0190-85f8-11e8-ae9b-a1b647b0d464,2eb036e5-cbda-4d3b-afdc-609f0c79dff9.json,2017,hacking,USD,46230.0,impact.overall_amount,Legal and regulatory,46230,Legal and regulatory: 46230 USD,1
+2EBB1ADC-0A84-4E7B-915C-7B794277CCC1,2EBB1ADC-0A84-4E7B-915C-7B794277CCC1.json,2014,malware; social,USD,300.0,impact.overall_amount,Response and recovery,300,Response and recovery: 300 USD,1
+2ED74EE4-D0BB-4727-96CC-627EC810BEAF,2ED74EE4-D0BB-4727-96CC-627EC810BEAF.json,2012,hacking,USD,1500000.0,impact.overall_amount,Asset and fraud,1.5e+06,Asset and fraud: 1.5e+06 USD,1
+F21801C6-AD72-4E05-997C-DF8C3D5AD05B,2F85F240-F4D1-4112-AE70-356C2C564230.json,2016,malware; social,USD,6000000.0,impact.overall_amount,Asset and fraud,6e+06,Asset and fraud: 6e+06 USD,1
+31373B41-D7FE-459E-8DA3-8F4C7FFA8A88,31373B41-D7FE-459E-8DA3-8F4C7FFA8A88.json,2013,error,USD,12000.0,impact.overall_amount,Legal and regulatory,12000,Legal and regulatory: 12000 USD,1
+14F4D6DD-E3D1-465F-BA83-210090617491,3215A6C8-2D19-4B0B-8D17-C861DD45F4E9.json,2016,hacking,USD,109364.0,impact.overall_amount,Response and recovery,109364,Response and recovery: 109364 USD,1
+32DB78FE-39BA-49E5-95A4-066306D58190,32DB78FE-39BA-49E5-95A4-066306D58190.json,2014,misuse,USD,1500000.0,impact.overall_amount,Asset and fraud,1.5e+06,Asset and fraud: 1.5e+06 USD,1
+96940160-fb23-11e9-ac31-5797fdf8a397,33fc392c-85a9-46c2-846e-b2c1a3c928e3.json,2014,misuse,USD,77000.0,impact.overall_amount,Brand damage,77000,Brand damage: 77000 USD,1
+36628749-6BBC-4628-9AB3-099E25D6FDEB,36628749-6BBC-4628-9AB3-099E25D6FDEB.json,2011,error,GBP,150000.0,impact.overall_amount,Legal and regulatory,150000,Legal and regulatory: 150000 GBP,1
+480D8474-BC64-493B-9A4C-891FB5E77114,36AC1990-6633-481D-BC83-36A823500AD0.json,2008,misuse,USD,1000000.0,impact.overall_amount,Asset and fraud,1e+06,Asset and fraud: 1e+06 USD,1
+3701372E-48D4-447C-9BBE-87E50EA072B5,3701372E-48D4-447C-9BBE-87E50EA072B5.json,2014,error,GBP,200.0,impact.overall_amount,Response and recovery,200,Response and recovery: 200 GBP,1
+38D440C8-5802-4880-BAA2-612B50D70B3F,38D440C8-5802-4880-BAA2-612B50D70B3F.json,2014,malware; social,USD,5000.0,impact.overall_amount,Response and recovery,5000,Response and recovery: 5000 USD,1
+48C4571D-CDB7-43E9-83AC-0F061CE2890C,399B76AF-0992-4635-93E6-80093E5E08F0.json,2014,misuse; physical,USD,443000.0,impact.overall_amount,Asset and fraud,443000,Asset and fraud: 443000 USD,1
+3B8C31B2-FCC0-4F6C-8B82-2411BBC09A1D,3B8C31B2-FCC0-4F6C-8B82-2411BBC09A1D.json,2013,physical,THB,100000.0,impact.overall_amount,Asset and fraud,100000,Asset and fraud: 100000 THB,1
+3C0F23D8-6996-425D-833B-DAAFFC0A71D4,3C0F23D8-6996-425D-833B-DAAFFC0A71D4.json,2013,physical; social,USD,250000.0,impact.overall_amount,Asset and fraud,250000,Asset and fraud: 250000 USD,1
+3CCF0BF0-EC5D-4F41-B2A2-29EA741FBA4B,3CCF0BF0-EC5D-4F41-B2A2-29EA741FBA4B.json,2010,physical,USD,3000000.0,impact.overall_amount,Legal and regulatory,3e+06,Legal and regulatory: 3e+06 USD,1
+3E0E7CFE-24D7-4516-8090-3890298EB4A0,3E0E7CFE-24D7-4516-8090-3890298EB4A0.json,2002,misuse,USD,450000.0,impact.overall_amount,Legal and regulatory,450000,Legal and regulatory: 450000 USD,1
+F070A514-CEA9-4F3C-A181-A82BAA23E24B,3E586CC0-2536-428A-AE43-10F4B4668E74.json,2015,error,EUR,180000.0,impact.overall_amount,Legal and regulatory,180000,Legal and regulatory: 180000 EUR,1
+3F2EF4B3-D7BE-431F-AAC9-65ACEFEE263D,3F2EF4B3-D7BE-431F-AAC9-65ACEFEE263D.json,2014,social,GBP,1100000.0,impact.overall_amount,Asset and fraud,1.1e+06,Asset and fraud: 1.1e+06 GBP,1
+DB3095ED-717B-4068-ACDC-C70B85B835CB,41DA10ED-6B6E-4EA3-B5B9-B4279BE911AC.json,2015,misuse; social,USD,200000.0,impact.overall_amount,Asset and fraud,200000,Asset and fraud: 200000 USD,1
+4412B2F1-6228-4040-A789-3488435E09EC,4412B2F1-6228-4040-A789-3488435E09EC.json,2014,hacking,USD,2600000.0,impact.overall_amount,Response and recovery,2.6e+06,Response and recovery: 2.6e+06 USD,1
+452A1A1E-053C-46D6-8387-1227F1002793,452A1A1E-053C-46D6-8387-1227F1002793.json,2013,hacking,USD,1085208.0,impact.overall_amount,Asset and fraud,1.08521e+06,Asset and fraud: 1.08521e+06 USD,1
+656b4d50-15e0-11ea-ba54-075d8b11bbd2,476277c4-77ac-4643-8d86-8a99dd128057.json,2019,hacking,USD,363852.0,impact.overall_amount,Asset and fraud,363852,Asset and fraud: 363852 USD,1
+8C3A8AF3-B297-4D86-A2BD-EE1D879E1C05,48C405B9-BFAF-406C-A087-38276A00CBAB.json,2012,misuse; social,USD,830000.0,impact.overall_amount,Legal and regulatory; Response and recovery,330000; 500000,Legal and regulatory: 330000 USD | Response and recovery: 500000 USD,2
+de6e2370-8aaf-11e8-874b-dd84fb61b260,492e3524-dae9-48a2-b9aa-9bfc6006d6d8.json,2017,error,GBP,200000.0,impact.overall_amount,Legal and regulatory,200000,Legal and regulatory: 200000 GBP,1
+49EBCC80-43B6-46AE-8D66-04CA07AC0064,49EBCC80-43B6-46AE-8D66-04CA07AC0064.json,2007,hacking; malware,USD,140000000.0,impact.overall_amount,Legal and regulatory,1.4e+08,Legal and regulatory: 1.4e+08 USD,1
+4B041779-20CC-47D8-8754-C99247946442,4B041779-20CC-47D8-8754-C99247946442.json,2015,error,GBP,250.0,impact.overall_amount,Legal and regulatory,250,Legal and regulatory: 250 GBP,1
+4C67C9D3-9D12-4839-93FA-3BC16DC4527C,4C67C9D3-9D12-4839-93FA-3BC16DC4527C.json,2013,hacking; malware,USD,243000000.0,impact.overall_amount,Business disruption; Response and recovery; Legal and regulatory,1.48e+08; 1.8e+07; 7.7e+07,Business disruption: 1.48e+08 USD | Response and recovery: 1.8e+07 USD | Legal and regulatory: 7.7e+07 USD,3
+4D8B3C4F-A6AB-4ACF-8663-8D711455707A,4D8B3C4F-A6AB-4ACF-8663-8D711455707A.json,2013,physical,USD,20.0,impact.overall_amount,Asset and fraud,20,Asset and fraud: 20 USD,1
+81FBB749-EACF-4CD6-AA5E-AE91BBB20866,4EDEE567-1591-4F7D-9ED7-6A5A1964ECBC.json,2015,hacking,GBP,400000.0,impact.overall_amount,Legal and regulatory,400000,Legal and regulatory: 400000 GBP,1
+edb48950-87bb-11ee-b955-bdb463ad03be,50099b85-c640-42be-86f3-b4b91357445c.JSON,2023,malware,GBP,15000000.0,impact.overall_amount,Response and recovery,700000,Response and recovery: 700000 GBP,1
+50F3A5DE-0154-4774-97E5-A6922E252BC2,50F3A5DE-0154-4774-97E5-A6922E252BC2.json,2008,misuse,USD,865000.0,impact.overall_amount,Legal and regulatory,865000,Legal and regulatory: 865000 USD,1
+E1B4CBCA-A981-45AC-9D44-E896E22F16CD,521226F5-A55E-463E-914D-8A6F2FB67273.json,2015,hacking; malware,USD,9000000.0,impact.overall_amount,Asset and fraud,9e+06,Asset and fraud: 9e+06 USD,1
+52EB7757-DFC3-4840-9179-4387BE140338,52EB7757-DFC3-4840-9179-4387BE140338.json,2015,misuse,USD,85000.0,impact.overall_amount,Asset and fraud,85000,Asset and fraud: 85000 USD,1
+5103D87D-4B92-40A7-9A41-144131DEE4D1,554770F0-E1A7-47B9-85F4-60010515F588.json,2015,misuse,USD,60000.0,impact.overall_amount,Asset and fraud,60000,Asset and fraud: 60000 USD,1
+55BF5F01-BA11-411E-BAA6-465E5FDEA0A4,55BF5F01-BA11-411E-BAA6-465E5FDEA0A4.json,2015,error,GBP,325000.0,impact.overall_amount,Legal and regulatory,325000,Legal and regulatory: 325000 GBP,1
+5A323F49-4F8B-45AA-A4A9-058A193649F7,5A323F49-4F8B-45AA-A4A9-058A193649F7.json,2013,physical,USD,3000.0,impact.overall_amount,Asset and fraud,3000,Asset and fraud: 3000 USD,1
+ad362d70-9cb6-11e8-ace0-d908cba85008,5b2fae9c-88f4-4025-b6ce-bc74effac765.json,2018,hacking,USD,974095.0,impact.overall_amount,Asset and fraud,974096,Asset and fraud: 974096 USD,1
+4F7DBD42-3425-4175-813F-2A5CFAEE970A,5D0A5769-E548-4C63-A9C3-91E99F04A38C.json,2016,hacking; social,KRW,4500000.0,impact.overall_amount,Legal and regulatory,4.5e+06,Legal and regulatory: 4.5e+06 KRW,1
+5D7CB445-4174-4C34-A09A-0D9BFFA99AB6,5D7CB445-4174-4C34-A09A-0D9BFFA99AB6.json,2011,hacking; malware,USD,508000.0,impact.overall_amount,Legal and regulatory,508000,Legal and regulatory: 508000 USD,1
+85D28315-5AFB-45AF-8624-EFC0526653E1,5FA714C4-9567-4B1D-AF5D-3A3F8E5581B4.json,2015,physical,GBP,15000.0,impact.overall_amount,Legal and regulatory,15000,Legal and regulatory: 15000 GBP,1
+5e272a70-c59a-11e7-8053-ff1e84d2b694,645c5b25-5168-42ed-949d-1d676e0914e8.json,2013,hacking,USD,60000.0,impact.overall_amount,Business disruption,60000,Business disruption: 60000 USD,1
+661CF4C9-B10F-4C3E-BEDE-5FD1768865E8,661CF4C9-B10F-4C3E-BEDE-5FD1768865E8.json,2013,error,USD,1500000.0,impact.overall_amount,Legal and regulatory,1.5e+06,Legal and regulatory: 1.5e+06 USD,1
+aca999f0-9730-11e7-a11c-5542f7e3819f,670931e5-7f52-4696-9c7a-535d8fb56fee.json,2012,misuse,USD,5500000.0,impact.overall_amount,Legal and regulatory,5.5e+06,Legal and regulatory: 5.5e+06 USD,1
+BD47CA16-5F24-4192-B1BD-BAAF5F37FF77,678B3094-C87B-4B9A-9220-3DE282C9D400.json,2010,misuse,USD,185000000.0,impact.overall_amount,Legal and regulatory,1.85e+08,Legal and regulatory: 1.85e+08 USD,1
+67BFC37E-BD53-4C6C-BFDB-5EBF78CADD01,67BFC37E-BD53-4C6C-BFDB-5EBF78CADD01.json,2012,error; hacking,GBP,200000.0,impact.overall_amount,Legal and regulatory,200000,Legal and regulatory: 200000 GBP,1
+69513EB9-04A9-4C04-81C1-BDB0D5B2ECBC,69513EB9-04A9-4C04-81C1-BDB0D5B2ECBC.json,2013,malware; social,USD,300.0,impact.overall_amount,Response and recovery,300,Response and recovery: 300 USD,1
+696DAF40-C970-4924-AA6A-3E0709C95E6B,696DAF40-C970-4924-AA6A-3E0709C95E6B.json,2011,hacking,USD,3000000.0,impact.overall_amount,Legal and regulatory,3e+06,Legal and regulatory: 3e+06 USD,1
+6B04926D-E79A-4812-B06B-FE666EB603EB,6B04926D-E79A-4812-B06B-FE666EB603EB.json,2011,misuse; social,USD,800000000.0,impact.overall_amount,Business disruption,8e+08,Business disruption: 8e+08 USD,1
+6CB53E4A-7B25-4E90-8F23-81F1849DE456,6CB53E4A-7B25-4E90-8F23-81F1849DE456.json,2012,error,USD,850000.0,impact.overall_amount,Legal and regulatory,850000,Legal and regulatory: 850000 USD,1
+6CE11E00-941D-4825-9886-761F7A4DF908,6CE11E00-941D-4825-9886-761F7A4DF908.json,2015,error,GBP,1800000.0,impact.overall_amount,Legal and regulatory,1.8e+06,Legal and regulatory: 1.8e+06 GBP,1
+7e58cfa0-b34e-11e7-9de8-4bde146bf807,6d566a93-83a6-476a-98c0-7280d3696c09.json,2015,physical,USD,430000.0,impact.overall_amount,Asset and fraud,430000,Asset and fraud: 430000 USD,1
+6DE4D114-AE14-4016-8495-8E432B1FB6D7,6DE4D114-AE14-4016-8495-8E432B1FB6D7.json,2013,misuse,USD,829600.0,impact.overall_amount,Asset and fraud,829600,Asset and fraud: 829600 USD,1
+6FEB644A-AA8F-471C-8B6B-86D671F73EA2,6FEB644A-AA8F-471C-8B6B-86D671F73EA2.json,2013,malware,USD,325000.0,impact.overall_amount,Legal and regulatory,325000,Legal and regulatory: 325000 USD,1
+7007688A-41A8-4F55-BFA2-C0CEC47F05D1,7007688A-41A8-4F55-BFA2-C0CEC47F05D1.json,2012,error,GBP,200000.0,impact.overall_amount,Legal and regulatory,200000,Legal and regulatory: 200000 GBP,1
+EE5F5142-A7B3-446E-8A95-350F6BA51837,70966A24-6D73-44B6-BE46-EACD3AC1244B.json,2016,misuse,EUR,406.0,impact.overall_amount,Legal and regulatory,406,Legal and regulatory: 406 EUR,1
+74A2CBA5-6A89-43FD-BD97-89B551353DD0,74A2CBA5-6A89-43FD-BD97-89B551353DD0.json,2013,hacking,USD,1100000.0,impact.overall_amount,Asset and fraud,1.1e+06,Asset and fraud: 1.1e+06 USD,1
+A564EB84-8047-4CC2-A870-4ED31319D2B8,78275788-C7E4-423D-AD54-D091D2F9081B.json,2015,hacking; malware; social,USD,1400.0,impact.overall_amount,Response and recovery,1400,Response and recovery: 1400 USD,1
+A8B8DFCE-3018-4627-916F-399BEBA65DD2,78AB4D41-1F16-4983-AE3C-0A5907B5DF35.json,2014,social,USD,480000.0,impact.overall_amount,Asset and fraud,480000,Asset and fraud: 480000 USD,1
+78AB8EAB-34AC-49A7-9CD1-4DF15C7306E3,78AB8EAB-34AC-49A7-9CD1-4DF15C7306E3.json,2012,misuse,USD,117000.0,impact.overall_amount,Asset and fraud,117000,Asset and fraud: 117000 USD,1
+79D1DDE7-B93F-4B8B-A281-2AED9FF942CA,79D1DDE7-B93F-4B8B-A281-2AED9FF942CA.json,2012,misuse,USD,81000.0,impact.overall_amount,Asset and fraud,81000,Asset and fraud: 81000 USD,1
+413692DC-F809-45AE-A421-CE286444A43F,7B9ED852-7867-4B0A-9E5F-52A6C008D8EE.json,2016,hacking; malware,USD,607.0,impact.overall_amount,Response and recovery,607,Response and recovery: 607 USD,1
+7D8DB525-8004-4E7F-95EC-C131CF2D9853,7D8DB525-8004-4E7F-95EC-C131CF2D9853.json,2015,misuse,USD,9000.0,impact.overall_amount,Asset and fraud,9000,Asset and fraud: 9000 USD,1
+7FBCC05F-1982-49BB-B720-4CA60D301D11,7FBCC05F-1982-49BB-B720-4CA60D301D11.json,2011,error,GBP,100000.0,impact.overall_amount,Legal and regulatory,100000,Legal and regulatory: 100000 GBP,1
+6168D43E-76A9-4456-814D-C4F709638BAF,8003D975-5B44-4ECA-BB90-54A7EA034EAE.json,2014,error; misuse,GBP,40000.0,impact.overall_amount,Legal and regulatory,40000,Legal and regulatory: 40000 GBP,1
+0225B675-ECA9-4052-A1AB-0C65F7E2882D,80CBB49D-6524-4DB4-80A7-148A2C241CD6.json,2016,physical,USD,150000.0,impact.overall_amount,Asset and fraud,150000,Asset and fraud: 150000 USD,1
+80F07C81-FEF5-435E-A066-E27C4B9B416E,80F07C81-FEF5-435E-A066-E27C4B9B416E.json,2011,malware,USD,150000.0,impact.overall_amount,Legal and regulatory,150000,Legal and regulatory: 150000 USD,1
+B0B6CA56-1A03-4314-87A8-28B1B539995C,8174F053-C6B5-4409-B6A5-EBD4DB63E483.json,2011,physical,USD,850000.0,impact.overall_amount,Legal and regulatory,850000,Legal and regulatory: 850000 USD,1
+764E53ED-A28B-480B-877E-E01C4CA57AB7,81DCA58E-E0F8-4109-8CFA-7B3634150B7B.json,2016,physical,USD,10000.0,impact.overall_amount,Asset and fraud,10000,Asset and fraud: 10000 USD,1
+5c248d80-2fbb-11e9-a1a1-c18441714bf8,847964b2-ce0e-4b5b-9ce8-085c933fe387.json,2015,social,GBP,200000.0,impact.overall_amount,Asset and fraud,200000,Asset and fraud: 200000 GBP,1
+854D3C22-2999-4384-867B-E4070408A4E7,854D3C22-2999-4384-867B-E4070408A4E7.json,2009,misuse,USD,52000.0,impact.overall_amount,Asset and fraud,52000,Asset and fraud: 52000 USD,1
+94227D7B-2051-41E5-9ADA-E9E4EA0A38A2,859D9E74-0C0A-4911-99D0-150A707DE26A.json,2016,social,EUR,40000000.0,impact.overall_amount,Asset and fraud,4e+07,Asset and fraud: 4e+07 EUR,1
+138A8C95-337B-4C35-881A-704B6D2F8029,85D6D661-D2FF-47DA-B8B1-4EF57413641F.json,2014,physical,GBP,15000.0,impact.overall_amount,Legal and regulatory,15000,Legal and regulatory: 15000 GBP,1
+87BB0274-107B-41C2-AAF5-208C22371377,87BB0274-107B-41C2-AAF5-208C22371377.json,2007,hacking; malware,USD,100000.0,impact.overall_amount,Asset and fraud,137000,Asset and fraud: 137000 USD,1
+873E5E1A-2ED6-4716-BF6F-A3B09EA2AA64,88C6116B-12D7-4E97-88A0-6D3F80723290.json,2015,misuse; physical,USD,5000.0,impact.overall_amount,Asset and fraud,5000,Asset and fraud: 5000 USD,1
+5be15eb0-0fc2-11ea-936a-1ffb751fb68b,8a3b617d-2f42-4b38-b845-441f506004f3.json,2019,malware,USD,5000.0,impact.overall_amount,Response and recovery; Other,2500; 2500,Response and recovery: 2500 USD | Other: 2500 USD,2
+8ACA5990-471E-4092-928E-DB5D16755266,8ACA5990-471E-4092-928E-DB5D16755266.json,2011,misuse,USD,2000.0,impact.overall_amount,Asset and fraud,2000,Asset and fraud: 2000 USD,1
+8ba0ea10-bf36-11eb-a64d-8b45ca6f7953,8ea511de-09cd-4b2d-9387-a7fa94e2944a.json,2021,malware,USD,4400000.0,impact.overall_amount,Other,4.4e+06,Other: 4.4e+06 USD,1
+8EBC3314-072D-4E6A-B18D-F548F4B15248,8EBC3314-072D-4E6A-B18D-F548F4B15248.json,2010,social,EUR,38000.0,impact.overall_amount,Legal and regulatory,38000,Legal and regulatory: 38000 EUR,1
+8EC8D370-F657-40C4-A8C2-9E38635E4DE2,8EC8D370-F657-40C4-A8C2-9E38635E4DE2.json,2012,error,USD,9870000.0,impact.overall_amount,Legal and regulatory,9.87e+06,Legal and regulatory: 9.87e+06 USD,1
+8F4508A0-EA75-4209-8E46-67D2BF949C2D,8F4508A0-EA75-4209-8E46-67D2BF949C2D.json,2007,hacking,USD,12000000.0,impact.overall_amount,Legal and regulatory,1.2e+07,Legal and regulatory: 1.2e+07 USD,1
+8D2BC18A-806E-49C8-96A0-F22D7579F93E,8FA5EDD1-F9BC-49AA-ABFB-E041CD2FE671.json,2013,error,USD,91141.0,impact.overall_amount,Legal and regulatory,91141,Legal and regulatory: 91141 USD,1
+913E3962-6CEB-4E07-BDC0-F0D03E14A401,913E3962-6CEB-4E07-BDC0-F0D03E14A401.json,2014,misuse; social,USD,44200.0,impact.overall_amount,Asset and fraud,44200,Asset and fraud: 44200 USD,1
+DD46F6F4-806C-4214-B426-0829CC0F1DAC,942CAFE3-7C47-4343-8B0F-7EF163957773.json,2012,misuse,EUR,26000.0,impact.overall_amount,Asset and fraud,26000,Asset and fraud: 26000 EUR,1
+009b2f20-0b66-11e8-827c-bba53cbad290,957d1a6c-de24-41d0-8d09-d72157da4848.json,2017,hacking,USD,87500000.0,impact.overall_amount,Response and recovery,8.75e+07,Response and recovery: 8.75e+07 USD,1
+99747F66-E0BC-4B56-8A4A-2DA12D90ED1B,99747F66-E0BC-4B56-8A4A-2DA12D90ED1B.json,2014,hacking; malware,USD,57400000.0,impact.overall_amount,Operating costs,5.74e+07,Operating costs: 5.74e+07 USD,1
+99C4097A-EE89-4CF0-A62F-7813707740D0,99C4097A-EE89-4CF0-A62F-7813707740D0.json,2013,misuse,USD,1440000.0,impact.overall_amount,Legal and regulatory,1.44e+06,Legal and regulatory: 1.44e+06 USD,1
+9B3CA79A-1CB4-4446-8542-1DC1661253CA,9B3CA79A-1CB4-4446-8542-1DC1661253CA.json,2010,misuse,CAD,16500.0,impact.overall_amount,Legal and regulatory,16500,Legal and regulatory: 16500 CAD,1
+9BE90EC4-4D60-40FA-A60A-F4391B4D475B,9BE90EC4-4D60-40FA-A60A-F4391B4D475B.json,2012,error,USD,18500.0,impact.overall_amount,Response and recovery,18500,Response and recovery: 18500 USD,1
+f6038ea0-0b69-11e8-827c-bba53cbad290,9c2e4f2a-4578-45d6-bd8d-538db5e014e5.json,2013,social,USD,100000000.0,impact.overall_amount,Asset and fraud,1e+08,Asset and fraud: 1e+08 USD,1
+C9C5CDB4-6E80-4ACB-8101-95017D7279C4,9CEF2EFF-9217-4893-AFA8-983BFA57575F.json,2015,physical,USD,350000.0,impact.overall_amount,Asset and fraud,350000,Asset and fraud: 350000 USD,1
+9DB4D353-45BB-43C8-95CD-7EC40748428C,9DB4D353-45BB-43C8-95CD-7EC40748428C.json,2013,physical,THB,270000.0,impact.overall_amount,Asset and fraud,270000,Asset and fraud: 270000 THB,1
+C18BF793-EE19-4225-A848-93378D1CE287,9EA084DE-3409-4485-A4BE-01F34D78CBAF.json,2016,malware; social,USD,1300.0,impact.overall_amount,Response and recovery,1300,Response and recovery: 1300 USD,1
+9EFB472D-D1D2-452C-A999-A349CA5B3795,9EFB472D-D1D2-452C-A999-A349CA5B3795.json,2013,hacking; social,ZAR,1682205.0,impact.overall_amount,Asset and fraud,1.6822e+06,Asset and fraud: 1.6822e+06 ZAR,1
+A144FC0C-40AE-4997-9B2A-D7DAF7816467,A144FC0C-40AE-4997-9B2A-D7DAF7816467.json,2014,error,USD,400000.0,impact.overall_amount,Legal and regulatory,400000,Legal and regulatory: 400000 USD,1
+54CA33C9-DF8A-43A3-ACBC-D37E2B17EAE4,A1D4F272-602A-49A5-AD30-2470F2E18E3E.json,2015,social,USD,495000.0,impact.overall_amount,Asset and fraud,495000,Asset and fraud: 495000 USD,1
+A37A1264-7C6E-4216-A6B0-1E38FCEB798D,A37A1264-7C6E-4216-A6B0-1E38FCEB798D.json,2011,misuse; social,GBP,18976062.0,impact.overall_amount,Asset and fraud,1.89761e+07,Asset and fraud: 1.89761e+07 GBP,1
+A3D12E02-BDE4-49D9-AFAD-A024BEF62EBD,A3D12E02-BDE4-49D9-AFAD-A024BEF62EBD.json,2011,physical,USD,150000.0,impact.overall_amount,Legal and regulatory,150000,Legal and regulatory: 150000 USD,1
+A488B0E7-E041-4C39-AFB3-558757867F82,A488B0E7-E041-4C39-AFB3-558757867F82.json,2011,hacking,GBP,171385000.0,impact.overall_amount,Legal and regulatory; Business disruption,1.525e+07; 1.71e+08,Legal and regulatory: 1.525e+07 GBP | Business disruption: 1.71e+08 GBP,2
+48934C98-689F-4EE7-905E-A525D8DAD761,A6261BDD-CA08-4FED-A699-746E7B34E76D.json,2011,error,USD,200000.0,impact.overall_amount,Legal and regulatory,200000,Legal and regulatory: 200000 USD,1
+74AD2D06-6FB8-4C5F-A24A-20A37760BB60,A6765531-A4BC-46B5-B459-A419686D1C85.json,2016,social,USD,28205.0,impact.overall_amount,Asset and fraud,28205,Asset and fraud: 28205 USD,1
+5342D838-4127-483B-9992-177F170F53D1,A9E3D2A1-4FE7-4112-93F4-1EA053A519E3.json,2016,error; misuse,USD,1000.0,impact.overall_amount,Asset and fraud,1000,Asset and fraud: 1000 USD,1
+EE678FD1-E70F-41E2-908F-6A4B7FE5AE4C,AB38E029-03B9-4E1A-B1F4-630A9FD5073A.json,2014,error,GBP,100000.0,impact.overall_amount,Legal and regulatory,100000,Legal and regulatory: 100000 GBP,1
+331DF63A-C160-406E-AAFD-B3BB173D6E77,AD484DCA-CC97-4BE3-9F7B-D44047ABE0E2.json,2013,misuse,USD,8000.0,impact.overall_amount,Asset and fraud,8000,Asset and fraud: 8000 USD,1
+765ce730-b6a1-11e8-b56a-011002460f8b,adf43229-edd4-47fe-97d5-9d5ea49b70d8.json,2016,malware,USD,130000.0,impact.overall_amount,Legal and regulatory,130000,Legal and regulatory: 130000 USD,1
+83CF2465-BBEA-4F73-B640-DC027CEEE5A1,AF2B73FA-4E6D-4490-866C-93463F445488.json,2015,hacking; physical,USD,90000.0,impact.overall_amount,Asset and fraud,90000,Asset and fraud: 90000 USD,1
+B09F4C80-19AA-4C6D-B024-FD85179A6555,B09F4C80-19AA-4C6D-B024-FD85179A6555.json,2014,error,AUD,40000.0,impact.overall_amount,Response and recovery,40000,Response and recovery: 40000 AUD,1
+5B1DE07F-0937-4CBD-9ECD-6D0452613F3F,B0A9687B-00CE-4E38-B9F3-B5971DB1663A.json,2015,physical,USD,3000000.0,impact.overall_amount,Asset and fraud,3e+06,Asset and fraud: 3e+06 USD,1
+B0B2D58E-1708-4CF4-852B-F3DE6915FDC9,B0B2D58E-1708-4CF4-852B-F3DE6915FDC9.json,2011,physical,USD,288000.0,impact.overall_amount,Response and recovery,288000,Response and recovery: 288000 USD,1
+B33EE37B-A29B-42CF-9B57-0BACCDA925DF,B33EE37B-A29B-42CF-9B57-0BACCDA925DF.json,2015,social,USD,46000000.0,impact.overall_amount,Asset and fraud,4.6e+07,Asset and fraud: 4.6e+07 USD,1
+B356D3E7-A041-427F-9477-D25AF2F6E9C6,B356D3E7-A041-427F-9477-D25AF2F6E9C6.json,2014,misuse,USD,1000000.0,impact.overall_amount,Response and recovery,1e+06,Response and recovery: 1e+06 USD,1
+B3DA37E3-2BE3-4861-AF13-EE14A4763893,B3DA37E3-2BE3-4861-AF13-EE14A4763893.json,2013,physical,USD,105404.0,impact.overall_amount,Asset and fraud,105404,Asset and fraud: 105404 USD,1
+6442de40-d585-11e7-af4f-6b5d4514198e,b3f450f4-902d-47f0-bc7f-7f4305237d39.json,2016,error,USD,264000.0,impact.overall_amount,Legal and regulatory,264000,Legal and regulatory: 264000 USD,1
+B5E2ACD7-9BD0-4406-ABA3-70D5DA1FF24A,B5E2ACD7-9BD0-4406-ABA3-70D5DA1FF24A.json,2011,misuse,USD,275000.0,impact.overall_amount,Legal and regulatory,275000,Legal and regulatory: 275000 USD,1
+B67BB154-50A4-4063-8534-A09240D174A8,B67BB154-50A4-4063-8534-A09240D174A8.json,2007,social,EUR,1000000.0,impact.overall_amount,Response and recovery,1e+06,Response and recovery: 1e+06 EUR,1
+B6B11328-10E5-46F1-ABFE-7BD4BD18118A,B6B11328-10E5-46F1-ABFE-7BD4BD18118A.json,2013,hacking,USD,39000000.0,impact.overall_amount,Asset and fraud,3.9e+07,Asset and fraud: 3.9e+07 USD,1
+80741BBD-AC31-48DB-BA51-3104C2DF596C,B6CED46F-E788-4909-867E-E5E23ECC527E.json,2015,misuse,USD,15000.0,impact.overall_amount,Legal and regulatory,15000,Legal and regulatory: 15000 USD,1
+B88E09D1-8309-4C06-9E4F-1A776189A8CB,B88E09D1-8309-4C06-9E4F-1A776189A8CB.json,2014,misuse,USD,16000.0,impact.overall_amount,Asset and fraud,16000,Asset and fraud: 16000 USD,1
+B8A3C389-C6C7-439A-B2CA-320B9CB51B2C,B8A3C389-C6C7-439A-B2CA-320B9CB51B2C.json,2013,error,USD,250000.0,impact.overall_amount,Legal and regulatory,250000,Legal and regulatory: 250000 USD,1
+6390A0A5-5990-4F69-B5A4-712D253E7743,B9A16911-E878-45AF-A632-4B766D52BA23.json,2016,hacking,USD,1000000000000.0,impact.overall_amount,Brand damage,1e+12,Brand damage: 1e+12 USD,1
+8A8802A7-B065-46D0-AB75-3FDFDEF7B812,B9D1DDCC-D3EC-49FC-A13A-C305592AA474.json,2014,misuse,USD,7800.0,impact.overall_amount,Asset and fraud,7800,Asset and fraud: 7800 USD,1
+0125ACA2-17F2-4BBC-AF88-1D21F296457C,BA065568-C2E3-43D2-B0A1-7B3483825888.json,2016,misuse,CZK,3600000.0,impact.overall_amount,Legal and regulatory,3.6e+06,Legal and regulatory: 3.6e+06 CZK,1
+553641B1-6C95-4159-A002-ABAE2E9C16F9,BBF1BDA8-8618-4C1C-A0D3-BA8A0F5E253B.json,2016,misuse; physical,USD,15000.0,impact.overall_amount,Asset and fraud,15000,Asset and fraud: 15000 USD,1
+7BD53F6E-9CE4-462C-8DBB-3980C6ACC723,BCFBDCBC-1FCF-4087-A802-7FF885F201B0.json,2011,misuse,USD,101000.0,impact.overall_amount,Asset and fraud,101000,Asset and fraud: 101000 USD,1
+251a97c0-d958-11e9-baf3-31037743ca61,bf7a414b-2d56-4709-8d2d-911af426664e.json,2017,hacking; social,USD,40000.0,impact.overall_amount,Asset and fraud,40000,Asset and fraud: 40000 USD,1
+C23E0769-187E-496D-BCB3-015DB74238BC,C23E0769-187E-496D-BCB3-015DB74238BC.json,2014,hacking,USD,177000.0,impact.overall_amount,Response and recovery,177000,Response and recovery: 177000 USD,1
+C312CE5A-7D8E-4739-BDAB-019617BC94F7,C312CE5A-7D8E-4739-BDAB-019617BC94F7.json,2010,misuse,USD,2500000.0,impact.overall_amount,Asset and fraud,2.5e+06,Asset and fraud: 2.5e+06 USD,1
+C31B2716-19F4-46F5-BB66-201D645C4174,C31B2716-19F4-46F5-BB66-201D645C4174.json,2014,error,USD,400000.0,impact.overall_amount,Legal and regulatory,400000,Legal and regulatory: 400000 USD,1
+C3659813-3267-483F-B2B5-7CF3D9D2851F,C3659813-3267-483F-B2B5-7CF3D9D2851F.json,2012,error,GBP,200000.0,impact.overall_amount,Legal and regulatory,200000,Legal and regulatory: 200000 GBP,1
+C48C8B46-10FD-41D1-8578-8FBD5265C1E8,C48C8B46-10FD-41D1-8578-8FBD5265C1E8.json,2013,error,USD,1200000.0,impact.overall_amount,Legal and regulatory,1.2e+06,Legal and regulatory: 1.2e+06 USD,1
+C5F18FF2-0578-4A0D-92DF-A2A200B978A8,C5F18FF2-0578-4A0D-92DF-A2A200B978A8.json,2014,hacking; malware,USD,10000000.0,impact.overall_amount,Response and recovery; Brand damage,1e+06; 9e+06,Response and recovery: 1e+06 USD | Brand damage: 9e+06 USD,2
+1e95ecc0-fe79-11e8-aee0-f7420d4f3238,c88dd109-5b07-4df2-b2cb-bdf4cfb73bc8.json,2015,misuse,USD,125000.0,impact.overall_amount,Legal and regulatory,125000,Legal and regulatory: 125000 USD,1
+DD248686-7857-4572-B7BC-2604CE3E1A10,C93884AB-FFE3-430D-BDF4-DDEFAA485CE6.json,2008,misuse,USD,438187.0,impact.overall_amount,Asset and fraud,438187,Asset and fraud: 438187 USD,1
+E18FAA55-DA0A-4BCB-8283-009B25DD1A7A,C95CEB46-5379-445F-90C7-90C14B45BFB0.json,2014,misuse; physical,USD,3100000.0,impact.overall_amount,Asset and fraud,3.1e+06,Asset and fraud: 3.1e+06 USD,1
+CA4AFCBD-7E98-42BB-BC41-6900222072E5,CA4AFCBD-7E98-42BB-BC41-6900222072E5.json,2012,physical,GBP,8500.0,impact.overall_amount,Legal and regulatory; Asset and fraud,5000; 3500,Legal and regulatory: 5000 GBP | Asset and fraud: 3500 GBP,2
+CED640CF-3BB0-4F87-969C-9D52FE4E438D,CED640CF-3BB0-4F87-969C-9D52FE4E438D.json,2012,misuse,USD,30000000.0,impact.overall_amount,Legal and regulatory,3e+07,Legal and regulatory: 3e+07 USD,1
+D01ABE67-31DD-4D31-92FE-995B64AE5E98,D01ABE67-31DD-4D31-92FE-995B64AE5E98.json,2012,physical,USD,985000.0,impact.overall_amount,Asset and fraud,985000,Asset and fraud: 985000 USD,1
+D1259A7C-C7E1-4CB3-9475-E89D353350A6,D1259A7C-C7E1-4CB3-9475-E89D353350A6.json,2013,error,USD,134000.0,impact.overall_amount,Legal and regulatory,134000,Legal and regulatory: 134000 USD,1
+8177D05E-66D1-4487-99E2-4F13E3544091,D3E50449-2203-42BC-9474-49FAD0CC52FA.json,2016,physical,USD,85000.0,impact.overall_amount,Asset and fraud,85000,Asset and fraud: 85000 USD,1
+D46C8F9F-04F9-42B4-A5BA-FC0D3917F518,D46C8F9F-04F9-42B4-A5BA-FC0D3917F518.json,2014,error,USD,140000.0,impact.overall_amount,Legal and regulatory,140000,Legal and regulatory: 140000 USD,1
+D53D6571-88F9-4B20-A6DE-0E88FB44BA99,D53D6571-88F9-4B20-A6DE-0E88FB44BA99.json,2015,misuse,USD,110000.0,impact.overall_amount,Asset and fraud,110000,Asset and fraud: 110000 USD,1
+D6A4A861-F899-4D9F-BC6F-048BD218A592,D6A4A861-F899-4D9F-BC6F-048BD218A592.json,2012,physical,USD,1700000.0,impact.overall_amount,Legal and regulatory,1.7e+06,Legal and regulatory: 1.7e+06 USD,1
+D7F3783A-8F00-4F8B-87C6-AEBD36616E87,D7F3783A-8F00-4F8B-87C6-AEBD36616E87.json,2010,error,USD,4800000.0,impact.overall_amount,Legal and regulatory,4.8e+06,Legal and regulatory: 4.8e+06 USD,1
+6C0081AE-CA60-414B-84F2-C7FFEC39563D,D87B7646-A080-4316-99E0-AAC5B4E2DC6A.json,2013,physical,USD,114135.0,impact.overall_amount,Asset and fraud,114135,Asset and fraud: 114135 USD,1
+D9C5CA62-FB99-43E0-BB1B-FAA662B6107C,D9C5CA62-FB99-43E0-BB1B-FAA662B6107C.json,2014,error,USD,1425000.0,impact.overall_amount,Legal and regulatory,1.425e+06,Legal and regulatory: 1.425e+06 USD,1
+DD8B6CD8-6481-40EF-9911-1983F284CE14,DD8B6CD8-6481-40EF-9911-1983F284CE14.json,2012,physical,USD,100000.0,impact.overall_amount,Legal and regulatory,100000,Legal and regulatory: 100000 USD,1
+E02B5800-D400-4F89-95CD-D533BAD30747,E02B5800-D400-4F89-95CD-D533BAD30747.json,2013,hacking; malware,USD,650000.0,impact.overall_amount,Asset and fraud,650000,Asset and fraud: 650000 USD,1
+E19FD70C-B8BA-4C1F-ADCF-2E6205F8B661,E19FD70C-B8BA-4C1F-ADCF-2E6205F8B661.json,2012,hacking; misuse,USD,738000.0,impact.overall_amount,Asset and fraud,738000,Asset and fraud: 738000 USD,1
+e7a45930-eead-11e7-b683-c1703914e4a4,e1ce8902-5b49-44da-bf62-9539df9bf25f.json,2013,physical,USD,1100000.0,impact.overall_amount,Legal and regulatory,1.1e+06,Legal and regulatory: 1.1e+06 USD,1
+E258C54F-1EAA-4B4F-A82B-11BDB1C6857D,E258C54F-1EAA-4B4F-A82B-11BDB1C6857D.json,2009,error,GBP,100000.0,impact.overall_amount,Legal and regulatory,100000,Legal and regulatory: 100000 GBP,1
+E5D427C6-B22B-47E8-8A3A-9FF7B99C07EC,E5D427C6-B22B-47E8-8A3A-9FF7B99C07EC.json,2012,misuse,USD,1000000.0,impact.overall_amount,Business disruption,1e+06,Business disruption: 1e+06 USD,1
+E64C49A7-DA82-4421-9F18-0D4CC2F5C491,E64C49A7-DA82-4421-9F18-0D4CC2F5C491.json,2013,misuse,USD,120000.0,impact.overall_amount,Asset and fraud,120000,Asset and fraud: 120000 USD,1
+E678CD41-6D98-49AF-AFFF-288115D4C5DF,E678CD41-6D98-49AF-AFFF-288115D4C5DF.json,2013,hacking; social,INR,9093188.0,impact.overall_amount,Asset and fraud,9.09319e+06,Asset and fraud: 9.09319e+06 INR,1
+E7EC52E4-FEFF-4392-B80B-2379E323F205,E7EC52E4-FEFF-4392-B80B-2379E323F205.json,2011,error,GBP,95000.0,impact.overall_amount,Legal and regulatory,95000,Legal and regulatory: 95000 GBP,1
+E84811CB-610F-43A7-A057-CE1E90E0468F,E84811CB-610F-43A7-A057-CE1E90E0468F.json,2012,hacking,USD,106000.0,impact.overall_amount,Legal and regulatory,106000,Legal and regulatory: 106000 USD,1
+EA650B9E-D168-4249-A95B-118DCD1A6FE0,EA650B9E-D168-4249-A95B-118DCD1A6FE0.json,2013,physical,USD,1800.0,impact.overall_amount,Asset and fraud,1800,Asset and fraud: 1800 USD,1
+EB89640F-5EDA-453F-9ED0-A6D408F68C53,EB89640F-5EDA-453F-9ED0-A6D408F68C53.json,2008,physical,USD,257710.0,impact.overall_amount,Asset and fraud,257710,Asset and fraud: 257710 USD,1
+EC5B111D-5F53-40CE-A2DD-14D647E86109,EC5B111D-5F53-40CE-A2DD-14D647E86109.json,2013,malware,USD,500000.0,impact.overall_amount,Operating costs,500000,Operating costs: 500000 USD,1
+EC89A10B-40FD-4A80-9053-022174FCCB83,EC89A10B-40FD-4A80-9053-022174FCCB83.json,2012,hacking,USD,45000000.0,impact.overall_amount,Asset and fraud,4.5e+07,Asset and fraud: 4.5e+07 USD,1
+EEAB01A2-7118-4E63-A9F8-0ED430087B16,EEAB01A2-7118-4E63-A9F8-0ED430087B16.json,2013,malware; social,USD,300.0,impact.overall_amount,Response and recovery,300,Response and recovery: 300 USD,1
+EED7240E-9F5A-4813-B803-9A2F518CBB76,EED7240E-9F5A-4813-B803-9A2F518CBB76.json,2012,hacking; malware,USD,1500000.0,impact.overall_amount,Asset and fraud,1.5e+06,Asset and fraud: 1.5e+06 USD,1
+38c7a230-b6a0-11e8-b56a-011002460f8b,f015b795-b677-4c31-a696-603a201619f0.json,2018,hacking,USD,290000.0,impact.overall_amount,Legal and regulatory,290000,Legal and regulatory: 290000 USD,1
+4135A837-4B0A-4139-9218-E082262B84E7,F2034765-5952-4831-8425-9362D78356CE.json,2014,misuse,USD,14424856.0,impact.overall_amount,Asset and fraud,1.44249e+07,Asset and fraud: 1.44249e+07 USD,1
+F61D6C46-14A7-42B2-8AD4-3808270BF631,F61D6C46-14A7-42B2-8AD4-3808270BF631.json,2014,hacking; malware; social,USD,250000000.0,impact.overall_amount,Operating costs,2.5e+08,Operating costs: 2.5e+08 USD,1
+6BA25696-4729-467F-8789-10635D6DAAE7,F6EE53DA-1CE6-4B29-B990-C5534B2881BD.json,2016,misuse; social,USD,400000.0,impact.overall_amount,Asset and fraud,400000,Asset and fraud: 400000 USD,1
+F76B3EDB-4602-4E86-801A-5506E6DF3FBC,F76B3EDB-4602-4E86-801A-5506E6DF3FBC.json,2013,misuse,USD,190000000.0,impact.overall_amount,Legal and regulatory,1.9e+08,Legal and regulatory: 1.9e+08 USD,1
+F8D2917D-11EB-4A6B-9D4E-EC5B258E793F,F8D2917D-11EB-4A6B-9D4E-EC5B258E793F.json,2015,hacking,GBP,60000000.0,impact.overall_amount,Operating costs; Brand damage,4e+07; 2e+07,Operating costs: 4e+07 GBP | Brand damage: 2e+07 GBP,2
+ff12a630-af56-11e7-b9af-6daebc71dd3b,f943fde2-c625-42aa-a0c4-010989983e11.json,2017,hacking; social,USD,475000.0,impact.overall_amount,Legal and regulatory,475000,Legal and regulatory: 475000 USD,1
+FDE74A73-2BAB-4A6B-A6DD-DAE91948EEF5,FDE74A73-2BAB-4A6B-A6DD-DAE91948EEF5.json,2012,hacking; malware,USD,135000.0,impact.overall_amount,Legal and regulatory; Asset and fraud,15000; 120000,Legal and regulatory: 15000 USD | Asset and fraud: 120000 USD,2
+FE435E44-C696-49B9-85B3-CC86A98EC4D9,FE435E44-C696-49B9-85B3-CC86A98EC4D9.json,2013,social,USD,12000.0,impact.overall_amount,Asset and fraud,12000,Asset and fraud: 12000 USD,1
